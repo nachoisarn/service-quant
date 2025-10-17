@@ -1,0 +1,44 @@
+# ---- Archivos del entorno virtual ----
+venv/
+.env/
+.venv/
+
+# ---- Archivos de Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Archivos de configuración locales ----
+*.env
+*.ini
+*.cfg
+*.toml
+*.yaml
+*.yml
+
+# ---- Logs ----
+*.log
+logs/
+debug.log
+
+# ---- Archivos temporales ----
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+
+# ---- Archivos de compilación ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Jupyter Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Cachés de herramientas ----
+.cache/
+.mypy_cache/
+.pytest_cache/
+covera
